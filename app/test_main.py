@@ -1,4 +1,4 @@
-import pytest
+﻿import pytest
 
 from app.main import is_isogram
 
@@ -13,7 +13,7 @@ from app.main import is_isogram
         pytest.param("look", False, id="consecutive_duplicate_letters"),
         pytest.param("banana", False, id="non_consecutive_duplicate_letters"),
         pytest.param("Adam", False, id="case_insensitive_first_and_third"),
-        pytest.param("moOse", False, id="case_insensitive_consecutive_letters"),
+        pytest.param("moOse", False, id="case_insensitive_consecutive"),
         pytest.param("Abba", False, id="case_insensitive_first_and_last"),
     ],
 )
