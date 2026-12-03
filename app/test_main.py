@@ -49,10 +49,25 @@ def test_should_return_false_when_same_letter_has_different_case(
     assert is_isogram(word) is False
 
 
-@pytest.mark.parametrize("word", ["Dermatoglyphics", "ISOGRAM", "PlayGrounds"])
+@pytest.mark.parametrize(
+    "word",
+    ["Dermatoglyphics", "ISOGRAM", "PlayGrounds"],
+)
 def test_should_return_true_when_isogram_has_mixed_case(word: str) -> None:
     assert is_isogram(word) is True
 
 
 def test_should_return_true_when_word_contains_all_letters_once() -> None:
-    assert
+    assert is_isogram("abcdefghijklmnopqrstuvwxyz") is True
+
+
+def test_should_return_false_when_long_word_has_repeated_letters() -> None:
+    assert is_isogram("a" * 10000) is False
+
+
+@pytest.mark.parametrize("word", [None, 123, ["a", "b"]])
+def test_should_raise_attribute_error_when_word_has_incorrect_type(
+    word: object,
+) -> None:
+    with pytest.raises(AttributeError):
+        is_isogram(word)
