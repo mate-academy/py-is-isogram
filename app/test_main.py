@@ -1,5 +1,6 @@
 import pytest
-from app import main
+from app.main import is_isogram
+
 
 @pytest.mark.parametrize(
     "word,result",
@@ -13,4 +14,4 @@ from app import main
     ]
 )
 def test_different_value(word: str, result: bool) -> None:
-    assert main.is_isogram(word) == result
+    assert is_isogram(word) == result
