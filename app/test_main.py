@@ -1,3 +1,16 @@
 from app.main import is_isogram
 
-# write your code here
+import pytest
+
+
+@pytest.mark.parametrize(
+    "word,expected",
+    [
+        ('playground', True),
+        ("look", False),
+        ("Adam", False),
+        ("", True)
+    ]
+)
+def test_example_case(word: str, expected: bool):
+    assert is_isogram(word) == expected
