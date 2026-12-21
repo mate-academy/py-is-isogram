@@ -11,7 +11,7 @@ import pytest
                              ("aA", False),
                              ("ABCD", True),
                              ("aaa", False),
-                             (" ", True),
+                             ("", True),
                              ("a", True),
                              ("abcd", True),
 
