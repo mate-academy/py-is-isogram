@@ -16,6 +16,7 @@ from app.main import is_isogram
         ("letter", False),
         ("hello", False),
         ("Alphabet", False),
+        ("Programming", False),
     ],
 )
 def test_is_isogram(word: str, expected: bool) -> None:
@@ -43,7 +44,6 @@ def test_is_isogram_is_case_insensitive(word: str) -> None:
         "Python",
         "Mate",
         "World",
-        "Programming",
     ],
 )
 def test_is_isogram_with_unique_letters(word: str) -> None:
